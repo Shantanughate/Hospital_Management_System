@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" >
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Management System</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center; 
+            align-items: center;
+            background-color: lightgrey;
+        }
+        .container-box {
+            
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .btn {
+            margin: 10px 0;
+            width: 220px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container-box">
+        <h4 class="mb-4 text-center">Fill up this to Register Your Hospital</h4>
+        <form action="insertHospital" >
+        <lable for="hospital_code"><b>Enter Hospital Code : </b></lable><br>
+        <input type="text" id="hospital_code" name="hospital_code"  class="form-control"><br>
+        
+        <lable for="hospital_name"><b>Enter Hospital Name : </b></lable><br>
+        <input type="text" id="hospital_name" name="hospital_name"  class="form-control"></br>
+        
+        <lable for="treatments"><b>Select Treatments : </b></lable><br>
+        <input type="checkbox" id="treatments" name="treatments" value="General Medicine"><b>General Medicine</b><br>
+        <input type="checkbox" id="treatments" name="treatments" value="Cardiology"><b>Cardiology</b><br>        
+        <input type="checkbox" id="treatments" name="treatments" value="Pulmonology"><b>Pulmonology</b><br>        
+        <input type="checkbox" id="treatments" name="treatments" value="Neurology"><b>Neurology</b><br>
+        <input type="checkbox" id="treatments" name="treatments" value="Orthopedics"><b>Orthopedics</b><br>
+        <input type="checkbox" id="treatments" name="treatments" value="Pediatrics"><b>Pediatrics</b><br>
+        <input type="checkbox" id="treatments" name="treatments" value="ENT"><b>ENT</b><br><br>
+        
+        <lable for="contact_name"><b>Contact Person Name : </b></lable><br>
+        <input type="text" id="contact_name" name="contact_name"  class="form-control"><br>
+        
+        <lable for="contact_number"><b>Contact Number of Hospital : </b></lable><br>
+        <input type="text" id="contact_number" name="contact_number"  class="form-control"><br><br>
+        
+        <lable for="location"><b>Enter Location : </b></lable><br>
+        <input type="text" id="location" name="location"  class="form-control"><br>
+       
+       
+        
+        <button type="submit" class="btn btn-outline-success btn-custom w-100">Submit</button><br>
+        </form>
+        <form action="welcome2.html" method="post">
+	    <button type="submit" class="btn btn-outline-success btn-custom w-100">Back</button>
+		</form>
+    </div>
+</body>
+</html>

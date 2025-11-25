@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Hospital user account creation</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            height: 100vh;
+            display: flex;
+            justify-content: center; 
+            align-items: center;
+            background-color: lightgrey;
+        }
+        .container-box {
+            
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 5px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .btn {
+            margin: 10px 0;
+            width: 220px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container-box">
+        <h4 class="mb-4 text-center">Account Creation</h4>
+        <form action="userDetails">
+        <lable for="name"><b>Name of user : </b></lable><br>
+        <input type="text" id="name" name="name"  class="form-control" required><br>
+        
+        <lable for="username"><b>Enter Username : </b></lable><br>
+        <input type="text" id="username" name="username"  class="form-control" required><br>
+        
+        <lable for="password"><b>Enter Password : </b></lable><br>
+        <input type="text" id="password" name="password"  class="form-control" required><br>
+        
+       	<lable for="re-enter"><b>Re-Enter Password : </b></lable><br>
+        <input type="text" id="re-enter" name="re-enter"  class="form-control" required><br>
+        
+        <button type="submit" class="btn btn-success w-100">Submit</button>
+        </form>
+    </div>
+</body>
+</html>
